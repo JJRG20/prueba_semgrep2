@@ -1,0 +1,6 @@
+rules:
+  - id: no-debug-log
+    message: "No uses debug_log() en producción. Puede filtrar datos sensibles."
+    severity: WARNING
+    languages: [python]
+    pattern: debug_log(...)
